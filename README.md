@@ -8,7 +8,7 @@
 [![CppNetworkArena](https://img.shields.io/badge/CppNetworkArena-Repository-blue?style=for-the-badge&logo=cplusplus)](https://github.com/MANGRYANG/CppNetworkArena)
 
 ### 문서 저장소
-[![CppNetworkArena Docs](https://img.shields.io/badge/CppNetworkArena-Documentation-purple?style=for-the-badge&logo=obsidian)](https://github.com/MANGRYANG/PixelOS-docs)
+[![CppNetworkArena Docs](https://img.shields.io/badge/CppNetworkArena-Documentation-purple?style=for-the-badge&logo=obsidian)](https://github.com/MANGRYANG/CppNetworkArena-docs)
 
 ---
 
